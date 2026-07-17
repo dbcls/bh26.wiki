@@ -38,6 +38,16 @@
   - **Final Wrap-up & Departure**
     - 07:00–09:00 Breakfast
     - 09:00–12:00 Wrap-up session
-    - 12:30 Depart from the venue by chartered bus
-    - Arrive at **Matsuyamashi Station and JR Matsuyama Station** around 13:00
-    - Arrive at **Matsuyama Airport** around 13:30
+  - **Departure options:**
+      - **Option A:**
+        - 12:30 Depart from Okudogo Ichiyunomori by chartered bus
+        - Stop at **[Dogo Onsen](https://dogo.jp/en/)** for lunch and sightseeing (~2.5 hours)
+        - 15:30 Depart from Dogo Onsen
+        - Arrive at **Matsuyama City Station** around 15:40
+        - Arrive at **JR Matsuyama Station** around 15:45
+        - Arrive at **Matsuyama Airport** around 16:00
+      - **Option B:**
+        - 12:30 Depart from Okudogo Ichiyunomori by chartered bus
+        - Arrive at **Matsuyama City Station** around 12:50
+        - Arrive at **JR Matsuyama Station** around 12:55
+        - Arrive at **Matsuyama Airport** around 13:10
