@@ -1,10 +1,9 @@
 ## BioHackathon 2026 Schedule *(subject to minor adjustments)*
 
 - **Sunday, 13th September**
-  - **Opening Workshop at [Ehime University](https://www.ehime-u.ac.jp/en/)** *(venue TBA)*
+  - **Opening Workshop at [Riziere Matsuyama](https://maps.app.goo.gl/bymEwtAGWaLWTqoE8)
     - 12:30 Registration opens
     - 13:00–15:30 Warm-up session
-      - Introduction to the BioHackathon and DBCLS services
       - Self-introduction of participants
     - 16:00 Depart for the BioHackathon venue by chartered bus
     - Arrive at [Okudogo Ichiyunomori](https://www.okudogo.co.jp/) around 17:00
@@ -40,5 +39,5 @@
     - 07:00–09:00 Breakfast
     - 09:00–12:00 Wrap-up session
     - 12:30 Depart from the venue by chartered bus
+    - Arrive at **Matsuyamashi Station and JR Matsuyama Station** around 13:00
     - Arrive at **Matsuyama Airport** around 13:30
-    - Arrive at **JR Matsuyama Station** around 14:00
