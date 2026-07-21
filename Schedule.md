@@ -44,8 +44,8 @@
         - Stop at **[Dogo Onsen](https://dogo.jp/en/)** for lunch and sightseeing (~2 hours)
         - 15:00 Depart from Dogo Onsen
         - Arrive at **Matsuyama City Station** around 15:10
-        - Arrive at **JR Matsuyama Station** around 15:15
-        - Arrive at **Matsuyama Airport** around 15:30
+        - Arrive at **JR Matsuyama Station** around 15:20
+        - Arrive at **Matsuyama Airport** around 15:40
       - **Option B:**
         - 12:30 Depart from Okudogo Ichiyunomori by chartered bus
         - Arrive at **Matsuyama City Station** around 12:50
