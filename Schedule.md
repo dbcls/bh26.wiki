@@ -3,10 +3,11 @@
 - **Sunday, 13th September**
   - Opening Workshop at [Riziere Matsuyama](https://maps.app.goo.gl/bymEwtAGWaLWTqoE8)
     - 12:30 Registration opens
-    - 13:00–15:30 Warm-up session
+    - 13:00–17:00 Warm-up session
+      - NLDP project in Japan (Database x AI)
       - Self-introduction of participants
-    - 16:00 Depart for the BioHackathon venue by chartered bus
-    - Arrive at [Okudogo Ichiyunomori](https://www.okudogo.co.jp/) around 17:00
+    - 17:00 Depart for the BioHackathon venue by chartered bus
+    - Arrive at [Okudogo Ichiyunomori](https://www.okudogo.co.jp/) around 17:30
     - 18:00 Dinner
 
 - **Monday, 14th September**
