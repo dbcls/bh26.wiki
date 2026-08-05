@@ -24,7 +24,7 @@
   - **Hackathon**
     - 07:00–09:00 Breakfast
     - 09:00–12:00 Hackathon
-    - 12:00–13:00 Lunch *(on your own)*
+    - 12:00–13:00 Lunch *(bento box on purchase)*
     - 13:00–17:30 Hackathon
     - 18:00–19:30 Dinner
 
@@ -32,7 +32,7 @@
   - **Hackathon and Writethon**
     - 07:00–09:00 Breakfast
     - 09:00–12:00 Hackathon
-    - 12:00–13:00 Lunch *(on your own)*
+    - 12:00–13:00 Lunch *(bento box on purchase)*
     - 13:00–18:00 Writethon
     - 18:30– Dinner & Super Liquorthon
 
