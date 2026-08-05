@@ -1,7 +1,7 @@
 ## BioHackathon 2026 Schedule *(subject to minor adjustments)*
 
 - **Sunday, 13th September**
-  - **Opening Workshop at [Riziere Matsuyama](https://maps.app.goo.gl/bymEwtAGWaLWTqoE8)
+  - Opening Workshop at [Riziere Matsuyama](https://maps.app.goo.gl/bymEwtAGWaLWTqoE8)
     - 12:30 Registration opens
     - 13:00–15:30 Warm-up session
       - Self-introduction of participants
