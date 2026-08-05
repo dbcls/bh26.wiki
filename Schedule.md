@@ -7,7 +7,7 @@
       - NLDP project in Japan (Database x AI)
       - Self-introduction of participants
     - 17:00 Depart for the BioHackathon venue by chartered bus
-    - Arrive at [Okudogo Ichiyunomori](https://www.okudogo.co.jp/) around 17:30
+    - 17:30 Arrive at [Okudogo Ichiyunomori](https://www.okudogo.co.jp/)
     - 18:00 Dinner
 
 - **Monday, 14th September**
