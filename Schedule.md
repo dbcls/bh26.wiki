@@ -16,7 +16,7 @@
     - 07:00–09:00 Breakfast
     - 09:00–11:50 Hackathon
     - 11:50–12:00 Group photo
-    - 12:00–13:30 Lunch *(on your own)*
+    - 12:00–13:30 Lunch *(bento box on purchase)*
     - 13:30–17:30 Hackathon
     - 18:00–19:30 Dinner
 
