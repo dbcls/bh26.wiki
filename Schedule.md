@@ -9,7 +9,7 @@
       - Show case of AI coding skills
     - 17:00 Depart for the BioHackathon venue by chartered bus
     - 17:30 Arrive at [Okudogo Ichiyunomori](https://www.okudogo.co.jp/)
-    - 18:00 Dinner
+    - 19:00 Dinner
 
 - **Monday, 14th September**
   - **Hackathon**
