@@ -82,3 +82,18 @@
 | Atsuko Yamaguchi | Tokyo City University (TCU) | Japan | |
 | Naoya Yoshikuwa | The University of Tokyo | Japan | |
 | Akiyasu C. Yoshizawa | Medical AI Center, Medical School, Niigata University | Japan | |
+| **Organizers** |-------------|---------|---------|
+| Saori Aono | Database Center for Life Science (DBCLS) | Japan | |
+| Hirokazu Chiba | Database Division for Life Science (DBCLS) | Japan | |
+| Toyofumi Fujiwara | Database Division for Life Science (DBCLS) | Japan | [PubCaseFinder](https://pubcasefinder.dbcls.jp/) |
+| Susumu Goto | Database Division for Life Science (DBCLS) | Japan | [LinkedIn](https://www.linkedin.com/in/susumu-goto/) |
+| Masae Hosoda | Database Division for Life Science (DBCLS) | Japan | |
+| Shuya Ikeda | Database Division for Life Science (DBCLS) | Japan | |
+| Toshiaki Katayama | Database Division for Life Science (DBCLS) | Japan | [LinkedIn](https://www.linkedin.com/in/toshiakikatayama/) |
+| Shuichi Kawashima | Database Division for Life Science (DBCLS) | Japan | [LinkedIn](https://www.linkedin.com/in/shuichikawashima/) |
+| Nobutaka Mitsuhashi | Database Division for Life Science (DBCLS) | Japan | |
+| Mari T. Minowa | Database Division for Life Science (DBCLS) | Japan | |
+| Yuki Moriya | Database Division for Life Science (DBCLS) | Japan | |
+| Tazro Ohta | Chiba University | Japan | [LinkedIn](https://www.linkedin.com/in/tazro) |
+| Keiko Sakuma | Database Division for Life Science (DBCLS) | Japan | |
+| Yasunori Yamamoto | Database Division for Life Science (DBCLS) | Japan | [LinkedIn](https://www.linkedin.com/in/yasunoriyamamoto) |
