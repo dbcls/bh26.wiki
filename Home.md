@@ -11,7 +11,6 @@ Welcome to the bh26 wiki!
 
 * [Information](<Information slide URL>)
 * [Introduction](<Introduction slide URL>)
-* [DBCLS services](<DBCLS services slide URL>)
 * [Self-introduction](<Self-introduction slide URL>)
 * [Hacking groups](<Hacking groups slide URL>)
 * [Wrap up](<Wrap up slide URL>)
