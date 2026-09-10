@@ -30,7 +30,6 @@
 | Ruka Kobayashi | Trinet Corporation | Japan | |
 | Julia Koblitz | OSIRIS Solutions GmbH | Germany | [LinkedIn](https://www.linkedin.com/in/julia-koblitz-529281148/) |
 | Amane Kurata | Hiroshima University | Japan | |
-| Jo-Hannah Llames | Philippine Genome Center (PGC) | Philippines | |
 | Angganararas (Anggi) Lungidningtyas | Biomedical and Genome Science Initiative (BGSi) | Indonesia | [LinkedIn](https://www.linkedin.com/in/anggi-lungidningtyas) |
 | Shuto Machida | Kyushu University | Japan | |
 | Rutharra Ghayadthri Manisekaran | National Cancer Centre Singapore (NCCS) | Singapore | [LinkedIn](https://www.linkedin.com/in/rutharra-ghayadthri-manisekaran-080a8a218/) |
@@ -56,7 +55,6 @@
 | Risa Otsuka | National Institute of Technology and Evaluation (NITE) | Japan | |
 | Daniel Puthawala | Nationwide Children's Hospital - Institute for Genomic Medicine | USA | [LinkedIn](https://www.linkedin.com/in/daniel-puthawala-a49aab74/) |
 | Núria Queralt-Rosinach | Leiden University Medical Center (LUMC) | Netherlands | [LinkedIn](https://www.linkedin.com/in/nqueralt/) |
-| Neha Rajagopal | Queen Mary University of London | United Kingdom | |
 | Ashanti Robinson | Soka University | Japan | |
 | Chipo Ruhwode | Kitasato University | Japan | [LinkedIn](https://www.linkedin.com/in/chipo-ruhwode-4869b326b) |
 | Apiwat Sangphukieo | Center of Multidisciplinary Technology for Advanced Medicine (CMUTEAM), Faculty of Medicine, Chiang Mai University | Thailand | [LinkedIn](http://linkedin.com/in/apiwat-sangphukieo) |
