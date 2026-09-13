@@ -14,7 +14,8 @@
 - **Monday, 14th September**
   - **Hackathon**
     - 07:00–09:00 Breakfast
-    - 09:00–11:50 Hackathon
+    - 09:00-10:00 Setup (organizer only)
+    - 10:00–11:50 Hackathon
     - 11:50–12:00 Group photo
     - 12:00–13:30 Lunch *(bento box on purchase)*
     - 13:30–17:30 Hackathon
