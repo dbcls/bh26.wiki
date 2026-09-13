@@ -11,7 +11,7 @@ Welcome to the bh26 wiki!
 
 * [Information](<Information slide URL>)
 * [Introduction](<Introduction slide URL>)
-* [Self-introduction](<S[elf-introduction slide URL](https://docs.google.com/presentation/d/1lZwGgC1dVN2u7bzaz_kprH3EGS1RcpXpylfaozdoQQc/edit?usp=sharing)>)
+* [Self-introduction](https://docs.google.com/presentation/d/1lZwGgC1dVN2u7bzaz_kprH3EGS1RcpXpylfaozdoQQc/edit?usp=sharing)
 * [Hacking groups](<Hacking groups slide URL>)
 * [Wrap up](<Wrap up slide URL>)
 
