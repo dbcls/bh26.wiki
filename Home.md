@@ -9,7 +9,7 @@ Welcome to the bh26 wiki!
 
 ## Slides
 
-* [Information](<Information slide URL>)
+* [Information](https://docs.google.com/presentation/d/1r04QwiAr-aIJ2hHei1yKSVoLKXi6Wvys3ZlditbG_jw/edit?usp=sharing)
 * [Introduction](<Introduction slide URL>)
 * [Self-introduction](https://docs.google.com/presentation/d/1lZwGgC1dVN2u7bzaz_kprH3EGS1RcpXpylfaozdoQQc/edit?usp=sharing)
 * [Hacking groups](<Hacking groups slide URL>)
