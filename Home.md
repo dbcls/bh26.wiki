@@ -13,7 +13,7 @@ Welcome to the bh26 wiki!
 * [Information](https://docs.google.com/presentation/d/1r04QwiAr-aIJ2hHei1yKSVoLKXi6Wvys3ZlditbG_jw/edit?usp=sharing)
 * [Self-introduction](https://docs.google.com/presentation/d/1lZwGgC1dVN2u7bzaz_kprH3EGS1RcpXpylfaozdoQQc/edit?usp=sharing)
 * [AI coding skills](https://docs.google.com/presentation/d/1YBQaYK04a1oRxYYeRhJ0-KobDwUkgzw9SJnxyTzES54/edit?usp=sharing)
-* [Hacking groups](<Hacking groups slide URL>)
+* [Hacking groups](https://docs.google.com/presentation/d/1wYvWt8g4B_-wHk4s-m21sc9a4a-HqqgPbhOwpcj6icU/edit?usp=sharing)
 * [Wrap up](<Wrap up slide URL>)
 
 ## Photos & more
