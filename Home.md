@@ -16,8 +16,11 @@ Welcome to the bh26 wiki!
 * [Hacking groups](https://docs.google.com/presentation/d/1wYvWt8g4B_-wHk4s-m21sc9a4a-HqqgPbhOwpcj6icU/edit?usp=sharing)
 * [Wrap up](<Wrap up slide URL>)
 
-## Photos & more
+## Photos
 
 * [Photo album](https://photos.app.goo.gl/sk36fAW6ghYzytb56) (Please feel free to add your photos!)
-*  [BioHackathon anthem](https://drive.google.com/file/d/1lojBqB1vD94t7X_Y6TfURwvzGfJxN3pT/view?usp=drive_link) ([lyrics](https://docs.google.com/document/d/1lpljLd36wz3gHkT0c5mQMNGmb2yPVRJHPhS8KFc64ig/edit?usp=sharing), [ElevenMusic](https://elevenlabs.io/music/songs/rDao1sdnLkM7pcoNcRd3))
+
+## Supplements
+
+* [BioHackathon anthem](https://drive.google.com/file/d/1lojBqB1vD94t7X_Y6TfURwvzGfJxN3pT/view?usp=drive_link) ([lyrics](https://docs.google.com/document/d/1lpljLd36wz3gHkT0c5mQMNGmb2yPVRJHPhS8KFc64ig/edit?usp=sharing), [ElevenMusic](https://elevenlabs.io/music/songs/rDao1sdnLkM7pcoNcRd3))
 * [BioHackathon promotion video](https://drive.google.com/file/d/1tx-_cqcQut63ldDhEBQo4mAznop06SRD/view?usp=sharing) ([YouTube](https://youtu.be/QAVQgP-I74Y?si=Y3oCztiqIPHLWrXK))
