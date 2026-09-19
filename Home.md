@@ -15,7 +15,7 @@ Welcome to the bh26 wiki!
 * [AI coding skills](https://docs.google.com/presentation/d/1YBQaYK04a1oRxYYeRhJ0-KobDwUkgzw9SJnxyTzES54/edit?usp=sharing)
 * [Hacking groups](https://docs.google.com/presentation/d/1wYvWt8g4B_-wHk4s-m21sc9a4a-HqqgPbhOwpcj6icU/edit?usp=sharing)
 * [BioHackrXiv explained](https://docs.google.com/presentation/d/193Qbc3M29t1Qr0PrRvPKinDXPvfcH3CJ4hBkMOUmChY/edit?slide=id.g2af314f854e_2_53#slide=id.g2af314f854e_2_53)
-* [Wrap up](<Wrap up slide URL>)
+* [Wrap up](https://docs.google.com/presentation/d/1-4ionX3oEbQT1hyqbLdYmyEmiAyDuZhk_SOqZChLi_A/edit?usp=sharing)
 
 ## Photos
 
