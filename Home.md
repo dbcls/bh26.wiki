@@ -17,9 +17,6 @@ Welcome to the bh26 wiki!
 * [BioHackrXiv explained](https://docs.google.com/presentation/d/193Qbc3M29t1Qr0PrRvPKinDXPvfcH3CJ4hBkMOUmChY/edit?slide=id.g2af314f854e_2_53#slide=id.g2af314f854e_2_53)
 * [Wrap up](https://docs.google.com/presentation/d/1-4ionX3oEbQT1hyqbLdYmyEmiAyDuZhk_SOqZChLi_A/edit?usp=sharing)
 
-## Photos
-
-* [Photo album](https://photos.app.goo.gl/sk36fAW6ghYzytb56) (Please feel free to add your photos!)
 
 ## Supplements
 
